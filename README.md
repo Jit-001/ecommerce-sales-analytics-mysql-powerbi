@@ -1,2 +1,2 @@
 # ecommerce-sales-analytics
-E-commerce Sales Analytics | End-to-End Data Analytics Portfolio Project
+End-to-end E-commerce Sales Analytics project using MySQL, SQL, Power BI, and DAX. Includes data cleaning, business analysis, and interactive dashboards.
