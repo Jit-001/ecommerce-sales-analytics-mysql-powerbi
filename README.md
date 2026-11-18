@@ -148,17 +148,10 @@ This dashboard helps answer the following business questions:
 ```text
 Ecommerce-Sales-PowerBI-Project/
 │
-├── Dataset/
-│   └── ecommerce_transactions.csv
-│
 ├── SQL/
-│   ├── 01_Create_Database_Tables.sql
-│   ├── 02_Data_Cleaning.sql
-│   ├── 03_Data_Transformation.sql
-│   └── 04_Business_Analysis_Queries.sql
 │
 ├── PowerBI/
-│   ├── Ecommerce_Sales_Dashboard.pbix
+│   |
 │   └── Dashboard_Screenshots/
 │       ├── 01_Executive_Sales_Overview.png
 │       ├── 02_Product_Performance.png
