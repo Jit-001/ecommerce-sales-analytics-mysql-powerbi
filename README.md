@@ -156,14 +156,19 @@ Ecommerce-Sales-PowerBI-Project/
 │
 ├── SQL/
 │
-├── PowerBI/
-│   |
-│   └── Dashboard_Screenshots/
+├── Dashboard_Screenshots/
 │       ├── 01_Executive_Sales_Overview.png
 │       ├── 02_Product_Performance.png
 │       ├── 03_Customer_Analytics.png
 │       ├── 04_Region_Performance.png
 │       └── 05_Detailed_Analysis.png
+│
+├── Power_BI/
+│       ├── Data_Modeling.png 
+│
+├── Documentation/
+│       ├── Business_Questions
+│
 │
 └── README.md
 ```
