@@ -1,5 +1,11 @@
 # 🛒 E-commerce Sales & Customer Analytics Dashboard | MySQL & Power BI
 
+👤 Author Jitendra Arora
+
+Data Analyst | Business Intelligence | SQL | Power BI
+
+This project is developed and maintained by Jitendra Arora as part of a professional data analytics portfolio.
+
 ## 📌 Project Overview
 
 This project focuses on analyzing e-commerce sales transactions to understand business performance, customer behavior, product sales, and regional trends.
