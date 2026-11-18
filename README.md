@@ -193,3 +193,13 @@ The project demonstrates an end-to-end approach to data analytics, from raw CSV 
 ---
 
 *This project was developed as part of my Data Analytics and Power BI portfolio to demonstrate practical SQL, data modeling, business analysis, and dashboard development skills.*
+
+© Copyright & Usage
+
+© 2026 Jitendra Arora. All Rights Reserved.
+
+This repository and its contents—including code, SQL scripts, Power BI files, dashboards, screenshots, documentation, and original analysis—are the intellectual property of Jitendra Arora.
+
+This repository is provided for viewing and portfolio purposes only. No permission is granted to copy, reproduce, modify, redistribute, republish, or present any part of this project as your own work without prior written permission from the author.
+
+All Rights Reserved.
