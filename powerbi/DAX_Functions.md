@@ -1,4 +1,4 @@
-#### DAX Measures used in this e-Commerce Dashboard
+#### DAX Measures used in this E-commerce Sales & Customer Analytics Dashboard
 
 
 
